@@ -1,4 +1,12 @@
 {
+    "encoder": {
+        "rotary": [
+            {"pin_a": "GP9", "pin_b": "GP10"}
+        ]
+    },
+    "features": {
+        "encoder": true
+    },
     "matrix_pins": {
         "cols": ["GP4", "GP5", "GP6", "GP6", "GP7", "GP8"],
         "rows": ["GP14", "GP15", "GP26", "GP26", "GP28"]
