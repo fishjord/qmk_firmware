@@ -8,8 +8,8 @@
         "encoder": true
     },
     "matrix_pins": {
-        "cols": ["GP4", "GP5", "GP6", "GP6", "GP7", "GP8"],
-        "rows": ["GP14", "GP15", "GP26", "GP26", "GP28"]
+        "cols": ["GP8", "GP9", "GP10", "GP11", "GP12", "GP13"],
+        "rows": ["GP3", "GP4", "GP5", "GP6", "GP7"]
     },
     "rgb_matrix": {
         "layout": [
