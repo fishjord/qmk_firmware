@@ -85,8 +85,8 @@
     "url": "https://github.com/fishjord/nest-keyboard",
     "usb": {
         "device_version": "0.0.1",
-        "pid": "0x8729",
-        "vid": "0xFEED"
+        "pid": "0xA13E",
+        "vid": "0xD230"
     },
     "ws2812": {
         "driver": "vendor"
